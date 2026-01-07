@@ -1,0 +1,85 @@
+# ===========================
+# General
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Python bytecode / caches
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ===========================
+# Virtual environments
+# ===========================
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# ===========================
+# Build / packaging
+# ===========================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheelhouse/
+
+# ===========================
+# IDE / editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# Jupyter
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+
+# ===========================
+# Project data outputs
+# Keep raw data out of git; keep processed artifacts optional
+# ===========================
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# If you create outputs/results folders later
+outputs/
+results/
+runs/
+checkpoints/
+models/
+
+# ===========================
+# OS / temp files
+# ===========================
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# ===========================
+# Optional: coverage
+# ===========================
+.coverage
+coverage.xml
+htmlcov/
